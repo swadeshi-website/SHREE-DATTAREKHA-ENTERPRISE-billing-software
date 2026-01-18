@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Login | Shree Datarekha Enterprises</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI, Arial, sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(135deg,#2b0018,#0b0006);
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+/* ===== HEADER ===== */
+.header{
+    margin-top:60px;
+    text-align:center;
+}
+
+.header h1{
+    color:white;
+    font-size:28px;
+}
+
+.header p{
+    color:#ff9fcf;
+    margin-top:6px;
+}
+
+/* ===== LOGIN CARD ===== */
+.login-box{
+    margin-top:50px;
+    width:340px;
+    max-width:90%;
+    background:rgba(255,20,147,0.2);
+    backdrop-filter:blur(14px);
+    padding:35px 30px;
+    border-radius:22px;
+    box-shadow:0 30px 70px rgba(0,0,0,0.7);
+    text-align:center;
+}
+
+.login-box h2{
+    color:#a8ffcf;
+    margin-bottom:20px;
+}
+
+.login-box input{
+    width:100%;
+    padding:12px;
+    border-radius:14px;
+    border:none;
+    outline:none;
+    margin-bottom:14px;
+    font-size:15px;
+}
+
+.login-box button{
+    width:100%;
+    padding:13px;
+    border-radius:16px;
+    border:none;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:600;
+    color:#004d2c;
+    background:linear-gradient(135deg,#9cffd8,#4cffb0);
+    transition:0.3s;
+}
+
+.login-box button:hover{
+    transform:translateY(-2px);
+}
+
+.error{
+    color:#ffdada;
+    margin-top:10px;
+    display:none;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+    <h1>Shree Datarekha Enterprises</h1>
+    <p>Billing Software</p>
+</div>
+
+<div class="login-box">
+    <h2>Secure Login</h2>
+    <input type="password" id="code" placeholder="Enter Login Code">
+    <button onclick="login()">Login</button>
+    <div class="error" id="error">Wrong code</div>
+</div>
+
+<script>
+function login(){
+    if(document.getElementById("code").value==="1234"){
+        window.location.href="first.html";
+    }else{
+        document.getElementById("error").style.display="block";
+    }
+}
+</script>
+
+</body>
+</html>

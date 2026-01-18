@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Shree Datarekha Enterprises | Billing Software</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI, Arial, sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(135deg,#2b0018,#0b0006);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* ===== MAIN CARD ===== */
+.container{
+    width:420px;
+    max-width:94%;
+    background:rgba(255,20,147,0.18);
+    backdrop-filter:blur(14px);
+    border-radius:24px;
+    padding:40px 30px;
+    box-shadow:0 30px 70px rgba(0,0,0,0.7);
+    text-align:center;
+}
+
+/* ===== IMAGE ===== */
+.logo{
+    width:180px;
+    max-width:80%;
+    margin-bottom:18px;
+    filter:blur(1.4px);
+    opacity:0.9;
+}
+
+/* ===== HEADER ===== */
+.title{
+    color:white;
+    font-size:26px;
+    font-weight:700;
+}
+
+.subtitle{
+    color:#ff9fcf;
+    font-size:15px;
+    margin-top:6px;
+}
+
+hr{
+    margin:22px 0;
+    border:none;
+    height:1px;
+    background:rgba(255,255,255,0.25);
+}
+
+/* ===== BUTTONS ===== */
+.menu{
+    display:flex;
+    flex-direction:column;
+    gap:14px;
+}
+
+.menu button{
+    padding:14px;
+    border:none;
+    border-radius:16px;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    color:white;
+    background:linear-gradient(135deg,#ff1493,#b0005c);
+    box-shadow:0 10px 25px rgba(255,20,147,0.6);
+    transition:0.3s ease;
+}
+
+.menu button:hover{
+    transform:translateY(-3px);
+}
+
+.logout{
+    background:linear-gradient(135deg,#000,#2b0020);
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- IMAGE (ONLY ON INDEX) -->
+    <img src="rahul.png" class="logo" alt="Logo">
+
+    <div class="title">Shree Datarekha Enterprises</div>
+    <div class="subtitle">Billing Software</div>
+
+    <hr>
+
+    <!-- BUTTONS -->
+    <div class="menu">
+        <button onclick="goProducts()">Products</button>
+        <button onclick="goBilling()">Billing</button>
+        <button onclick="goReports()">Reports</button>
+        <button onclick="goBills()">Bills</button>
+        <button class="logout" onclick="logout()">Logout</button>
+    </div>
+
+</div>
+
+<script>
+/* ===== NAVIGATION (FIXED) ===== */
+
+function goProducts(){
+    window.location.href = "products.html";
+}
+
+function goBilling(){
+    window.location.href = "billing.html";
+}
+
+function goReports(){
+    window.location.href = "report.html";
+}
+
+function goBills(){
+    window.location.href = "bill.html";
+}
+
+function logout(){
+    sessionStorage.clear();
+    localStorage.clear();
+    window.location.href = "index.html";
+}
+</script>
+
+</body>
+</html>

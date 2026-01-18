@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Products | Shree Datarekha Enterprises</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI, Arial, sans-serif;
+}
+
+/* ===== BACKGROUND ===== */
+body{
+    min-height:100vh;
+    background:linear-gradient(135deg,#2b0018,#0b0006);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* ===== MAIN CARD ===== */
+.container{
+    width:420px;
+    max-width:94%;
+    background:rgba(255,20,147,0.18);
+    backdrop-filter:blur(14px);
+    border-radius:24px;
+    padding:35px 30px;
+    box-shadow:0 30px 70px rgba(0,0,0,0.7);
+    text-align:center;
+}
+
+/* ===== HEADER ===== */
+.shop-name{
+    color:white;
+    font-size:26px;
+    font-weight:700;
+}
+
+/* ===== SECTION TITLE WITH LINE ===== */
+.section{
+    display:flex;
+    align-items:center;
+    margin:22px 0;
+    color:#ff9fcf;
+    font-size:15px;
+    letter-spacing:1px;
+}
+
+.section::before,
+.section::after{
+    content:"";
+    flex:1;
+    height:1px;
+    background:rgba(255,255,255,0.25);
+}
+
+.section span{
+    padding:0 12px;
+}
+
+/* ===== BUTTONS ===== */
+.buttons{
+    display:flex;
+    flex-direction:column;
+    gap:14px;
+}
+
+.buttons button{
+    padding:14px;
+    border:none;
+    border-radius:16px;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    color:white;
+    background:linear-gradient(135deg,#ff1493,#b0005c);
+    box-shadow:0 10px 25px rgba(255,20,147,0.6);
+    transition:0.3s ease;
+}
+
+.buttons button:hover{
+    transform:translateY(-3px);
+}
+
+.back{
+    background:linear-gradient(135deg,#000,#2b0020);
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:480px){
+    .shop-name{font-size:22px;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- SHOP NAME -->
+    <div class="shop-name">Shree Datarekha Enterprises</div>
+
+    <!-- PRODUCTS TITLE -->
+    <div class="section">
+        <span>Products</span>
+    </div>
+
+    <!-- BUTTONS ONLY -->
+    <div class="buttons">
+        <button onclick="goAdd()">Add Products</button>
+        <button onclick="goRemove()">Remove Products</button>
+        <button onclick="goChange()">Change Products</button>
+        <button onclick="goView()">View All Products</button>
+        <button class="back" onclick="goBack()">Back</button>
+    </div>
+
+</div>
+
+<script>
+function goAdd(){
+    window.location.href = "add-product.html";
+}
+
+function goRemove(){
+    window.location.href = "remove-product.html";
+}
+
+function goChange(){
+    window.location.href = "change-product.html";
+}
+
+function goView(){
+    window.location.href = "view-products.html";
+}
+
+function goBack(){
+    window.location.href = "first.html";
+}
+</script>
+
+</body>
+</html>
